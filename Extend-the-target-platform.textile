@@ -1,5 +1,3 @@
-h1. Extend the target platform
-
 The target definition file (@platform/hale-platform.target@) specifies which bundles are available in the development environment. If for some reason you need additional libraries as dependencies, the preferred way is that you add an update site (p2 repository) that contains the needed libraries.
 For local testing you can also add local folders containing OSGi bundles to the target definition.
 
