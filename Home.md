@@ -1,1 +1,1 @@
-Welcome to the hale wiki!
+Welcome to the halestudio wiki!
