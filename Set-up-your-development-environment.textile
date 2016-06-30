@@ -1,5 +1,3 @@
-h1. Set up your development environment
-
 h2. Java
 
 To compile HALE the Java Development Kit (JDK) version 8 or later is needed.
