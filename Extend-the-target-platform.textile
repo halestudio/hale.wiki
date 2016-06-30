@@ -1,0 +1,8 @@
+h1. Extend the target platform
+
+The target definition file (@platform/hale-platform.target@) specifies which bundles are available in the development environment. If for some reason you need additional libraries as dependencies, the preferred way is that you add an update site (p2 repository) that contains the needed libraries.
+For local testing you can also add local folders containing OSGi bundles to the target definition.
+
+When you want to contribute to the HALE repository and need additional dependencies (and they are compatible to HALE's license), you can add it to the build of the "main HALE target platform on GitHub":https://github.com/halestudio/hale-platform and file a pull request. Local testing you can do by building the update site locally and adding it to the target definition file instead of the version that is used there by default (make sure you remove the right one - there are a few update sites in the target definition).
+
+We build our update sites with third party dependencies using "bnd-platform":https://github.com/stempler/bnd-platform - this could also be a viable option for you for creating an update site. Anyway, if you plan to extend the main HALE target platform, you should take a look at the documentation there on how to do it.
