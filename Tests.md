@@ -6,6 +6,8 @@ Test bundles/fragments need to be added to the Tests.product. Make sure the prod
 
 To run all tests the simplest way is to run the Tests product from within Eclipse. To run single test classes or methods, you can right click them in Eclipse and select Run As → JUnit Plug-in Test
 
+If you want to run only certain tests in the test product use the `-class <pattern>` argument. The pattern allows `*` as a simple wild card.
+
 Allure
 ------
 
