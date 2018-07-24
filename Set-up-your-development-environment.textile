@@ -13,7 +13,7 @@ h3. Required plugins
 
 Eclipse plugins required for compiling and running HALE.
 
-* "Groovy-Eclipse":https://github.com/groovy/groovy-eclipse/wiki (make sure to install the optional Groovy 2.3 compiler)
+* "Groovy-Eclipse":https://github.com/groovy/groovy-eclipse/wiki (make sure to install the sometimes optional Groovy 2.4 compiler)
 
 h2. Projects
 
