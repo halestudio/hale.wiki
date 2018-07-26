@@ -1,19 +1,20 @@
 h2. Java
 
-To compile HALE the Java Development Kit (JDK) version 8 or later is needed.
-Windows users can get it "here":http://www.oracle.com/technetwork/java/javase/downloads/index.html.
+To compile hale studio the Java Development Kit (JDK) version 8 is needed.
+Java 9 is currently not supported.
+Windows users can get the JDK "here":http://www.oracle.com/technetwork/java/javase/downloads/index.html.
 
 h2. Eclipse
 
 HALE is based on Equinox and Eclipse and also uses Eclipse as its IDE.
-For the development at least Eclipse Mars (4.5) is recommended.
+The current development version uses Eclipse Photon (4.8) as it's base. It is recommended to use at least this version as IDE as well.
 Eclipse can be downloaded "here":http://www.eclipse.org/downloads/.
 
 h3. Required plugins
 
 Eclipse plugins required for compiling and running HALE.
 
-* "Groovy-Eclipse":https://github.com/groovy/groovy-eclipse/wiki (make sure to install the sometimes optional Groovy 2.4 compiler)
+* "Groovy-Eclipse":https://github.com/groovy/groovy-eclipse/wiki (make sure to install the sometimes optional Groovy 2.4 compiler and activate it in the preferences)
 
 h2. Projects
 
@@ -31,7 +32,6 @@ The projects are grouped in the following folders:
 * *ext* - Optional HALE extensions, e.g. third party provided, grouped again by specific extension
 * *cst* - The conceptual schema transformer (CST) as transformation service implementation, Java transformation functions
 * *util* - Utility projects
-* *legacy* - Legacy projects that will be deleted step by step (because they will not be used any more in that form, the code still needed will be migrated to other projects) 
 
 Projects in the folders @ui@, @common@, @server@, @cst@, @util@, @io@ must follow naming conventions in project/bundle and package names.
 
