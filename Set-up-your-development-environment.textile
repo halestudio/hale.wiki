@@ -6,13 +6,13 @@ Windows users can get the JDK "here":https://adoptopenjdk.net/releases.html?vari
 
 h2. Eclipse
 
-HALE is based on Equinox and Eclipse and also uses Eclipse as its IDE.
-The current development version uses Eclipse Photon (4.8) as it's base. It is recommended to use at least this version as IDE as well.
+hale studio is based on Equinox and Eclipse and also uses Eclipse as its IDE.
+The current development version uses Eclipse 2020-03 (4.15) as its base. It is recommended to use at least this version as IDE as well.
 Eclipse can be downloaded "here":http://www.eclipse.org/downloads/.
 
 h3. Required plugins
 
-Eclipse plugins required for compiling and running HALE.
+Eclipse plugins required for compiling and running hale.
 
 * "Groovy-Eclipse":https://github.com/groovy/groovy-eclipse/wiki (make sure to install the sometimes optional Groovy 2.4 compiler and activate it in the preferences)
 
@@ -43,6 +43,6 @@ The @platform@ project contains a file @hale-platform.target@. This file represe
 # Wait until the job _Resolving Target Definition_ is completed (otherwise you will get errors when you continue). If there are errors resolving the platform, usually just trying it again (by closing and opening the target file again) works.
 # Select _Set as Target Platform_ in the upper right corner of the editor.
 
-h2. Launch HALE
+h2. Launch hale studio
 
-The @eu.esdihumboldt.hale.ui.application@ project contains a file @HALE.product@ which is the product definition of HALE. Open the file in Eclipse and select _Launch an Eclipse application_ in the editor (either on the page Overview or in the toolbar in the upper right corner of the editor).
+The @eu.esdihumboldt.hale.ui.application@ project contains a file @HALE.product@ which is the product definition of hale. Open the file in Eclipse and select _Launch an Eclipse application_ in the editor (either on the page Overview or in the toolbar in the upper right corner of the editor).
