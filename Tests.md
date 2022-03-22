@@ -2,11 +2,28 @@ Tests are implemented using JUnit. Tests for classes in a bundle are not added t
 
 Names of test classes by convention end with Test, or with IT if they are integration tests.
 
-Test bundles/fragments need to be added to the Tests.product. Make sure the product validates.
+Test bundles/fragments need to be added to the `Tests.product`. Make sure the product validates.
 
-To run all tests the simplest way is to run the Tests product from within Eclipse. To run single test classes or methods, you can right click them in Eclipse and select Run As → JUnit Plug-in Test
+### Run all tests
 
-If you want to run only certain tests in the test product use the `-class <pattern>` argument. The pattern allows `*` as a simple wild card.
+To run all tests the simplest way is to run the `Tests.product` from within Eclipse.
+
+### Run a single test class or method
+
+To run single test classes or methods, you can right click them in Eclipse and select _Run As → JUnit Plug-in Test_.
+
+However with newer Eclipse versions startup times of tests run this way have been very long, so you can as an alternative run individual test classses or methods based on the test product.
+This is the suggested approach:
+
+1. If you want to run only certain tests with the test product you first need a run configuration that you can adapt. The simplest way to create one is to use the option to run the `Tests.product` from the Eclipse editor. You can cancel the run right afterwards.
+2. Now you have a run configuration based on the test product that you can adapt. If you want to avoid changes to your adaptions when you run the product again, create a copy of the run configuration.
+3. In the run configuration you can extend the program arguments by arguments supported by the test runner used in the test product to select individual test classes or methods:
+    - Specify one or more test classes using the `-class <pattern>` arguments. The pattern can be a fully qualified class name or a simple class name and also allows `*` as a simple wild card.
+    - Specify one or more test methods to run using the `-method <method-name>` arguments. If omitted all test methods in the identified classes will be run.
+    - Specifying the bundle where the classes can be found can speed up looking for the classes. Use `-bundle <bundle-symbolic-name>` arguments to specify one ore more bundles to search in. If not specified test classes will be looked for in all bundles ending on `.test`.
+4. Run or debug the test(s) based on your adapted run configuration. Please be aware that this does not work together with the JUnit integration in Eclipse, so you need to check the console output whether a test was run and if it was successful or failed.
+
+You can find more details on the arguments for the test runner [here](https://github.com/halestudio/equinox-test#configuration).
 
 Allure
 ------
