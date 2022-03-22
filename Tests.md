@@ -12,7 +12,10 @@ To run all tests the simplest way is to run the `Tests.product` from within Ecli
 
 To run single test classes or methods, you can right click them in Eclipse and select _Run As → JUnit Plug-in Test_.
 
-However with newer Eclipse versions startup times of tests run this way have been very long, so you can as an alternative run individual test classses or methods based on the test product.
+However with newer Eclipse versions startup times of tests run this way have been very long.
+What you can do to speed this process up is adapting the run configuration for the test, to only include required bundles and to only auto-start bundles where this is required.
+
+This is a very tedious process if you need to repeat that for every test, so as an alternative you can also run individual test classses or methods based on the test product.
 This is the suggested approach:
 
 1. If you want to run only certain tests with the test product you first need a run configuration that you can adapt. The simplest way to create one is to use the option to run the `Tests.product` from the Eclipse editor. You can cancel the run right afterwards.
