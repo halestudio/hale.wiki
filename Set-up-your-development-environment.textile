@@ -18,7 +18,7 @@ h3. Required plugins
 Eclipse plugins required for compiling and running hale.
 
 * "Groovy-Eclipse":https://github.com/groovy/groovy-eclipse/wiki (make sure to install the sometimes optional Groovy 2.4 compiler and activate it in the preferences)
-** Please note that recent versions of Groovy Eclipse no longer support Groovy 2.4, so you need to use older releases up to 3.7.0
+** Please note that recent versions of Groovy Eclipse no longer support Groovy 2.4, so you need to use older Groovy Eclipse releases up to 3.7.0
 *** You can find the update site for Eclipse 2020-03 "here":https://dist.springsource.org/release/GRECLIPSE/3.7.0/e4.15 (to be used in the _"Install new software..."_ dialog in Eclipse)
 
 h2. Projects
