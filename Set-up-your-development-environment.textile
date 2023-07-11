@@ -5,10 +5,11 @@ Users can get the JDK "here":https://adoptium.net/en-GB/temurin/releases/.
 
 h2. Eclipse
 
-hale studio is based on Equinox and Eclipse and also uses Eclipse as its IDE.
-The current development version uses Eclipse 2022-06 (4.24.0) as its base. It is recommended to use at least this version as IDE as well.
+Hale studio is based on Equinox and Eclipse and also uses Eclipse as its IDE.
+The current development version uses Eclipse 2020-03 (4.15) as its base. However, it is required to use newer versions for development, since 2020-03 does not support Java 17 for development. 
+
 Eclipse can be downloaded "here":http://www.eclipse.org/downloads/.
-Eclipse 2022-06 in particular can be found "here":https://www.eclipse.org/downloads/packages/release/2022-06/r.
+Eclipse 2022-06 (4.24.0) in particular which supports Java 17 can be found "here":https://www.eclipse.org/downloads/packages/release/2022-06/r.
 We recommend using the "Eclipse IDE for RCP and RAP Developers" package.
 
 
