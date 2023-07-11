@@ -1,15 +1,14 @@
 h2. Java
 
-To compile hale studio the Java Development Kit (JDK) version 8 is needed.
-Java 9 is currently not supported.
-Windows users can get the JDK "here":https://adoptopenjdk.net/releases.html?variant=openjdk8&jvmVariant=hotspot.
+To compile hale studio the Java Development Kit (JDK) version 17 is needed.
+Users can get the JDK "here":https://adoptium.net/en-GB/temurin/releases/.
 
 h2. Eclipse
 
 hale studio is based on Equinox and Eclipse and also uses Eclipse as its IDE.
-The current development version uses Eclipse 2020-03 (4.15) as its base. It is recommended to use at least this version as IDE as well.
+The current development version uses Eclipse 2022-06 (4.24.0) as its base. It is recommended to use at least this version as IDE as well.
 Eclipse can be downloaded "here":http://www.eclipse.org/downloads/.
-Eclipse 2020-03 in particular can be found "here":https://www.eclipse.org/downloads/packages/release/2020-03/r.
+Eclipse 2022-06 in particular can be found "here":https://www.eclipse.org/downloads/packages/release/2022-06/r.
 We recommend using the "Eclipse IDE for RCP and RAP Developers" package.
 
 
@@ -17,9 +16,9 @@ h3. Required plugins
 
 Eclipse plugins required for compiling and running hale.
 
-* "Groovy-Eclipse":https://github.com/groovy/groovy-eclipse/wiki (make sure to install the sometimes optional Groovy 2.4 compiler and activate it in the preferences)
-** Please note that recent versions of Groovy Eclipse no longer support Groovy 2.4, so you need to use older Groovy Eclipse releases up to 3.7.0
-*** You can find the update site for Eclipse 2020-03 "here":https://dist.springsource.org/release/GRECLIPSE/3.7.0/e4.15 (to be used in the _"Install new software..."_ dialog in Eclipse)
+* "Groovy-Eclipse":https://github.com/groovy/groovy-eclipse/wiki (make sure to install the sometimes optional Groovy 2.5.18 compiler and activate it in the preferences)
+** Please note that recent versions of Groovy Eclipse no longer support Groovy 2.5, so you need to use older Groovy Eclipse releases.
+*** You can find the update site for Eclipse 2022-06 (4.24.0) "here":https://github.com/groovy/groovy-eclipse/wiki/4.7.0-Release-Notes#update-sites (to be used in the _"Install new software..."_ dialog in Eclipse)
 
 h2. Projects
 
