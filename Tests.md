@@ -28,8 +28,14 @@ This is the suggested approach:
 
 You can find more details on the arguments for the test runner [here](https://github.com/halestudio/equinox-test#configuration).
 
+Usually when running the tests like this you should at the end get a summary and details on the failed tests.
+It was observed that this does not work in all cases, which prevents you from easily getting the information on if and what tests failed.
+As a workaround you can add the argument `-out <file>` to create a JUnit test report XML file. You can check the file for the results or visualize it, e.g. in [this online tool](https://lotterfriends.github.io/online-junit-parser/).
+
 Allure
 ------
+
+**Note: Integration of Allure in testing is not supported anymore in hale 5+** (additional effort would need to be spent to make it working again)
 
 The [Allure test framework](http://allure.qatools.ru/) can be used to augment tests with additional information like file attachments, categorisation in Features and Stories and partitioning into steps.
 
