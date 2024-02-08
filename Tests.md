@@ -4,6 +4,13 @@ Names of test classes by convention end with Test, or with IT if they are integr
 
 Test bundles/fragments need to be added to the `Tests.product`. Make sure the product validates.
 
+Please see the sections below in how to run the tests.
+You can find more details on the arguments for the test runner [here](https://github.com/halestudio/equinox-test#configuration).
+
+Usually when running the tests like this you should at the end get a summary and details on the failed tests.
+It was observed that this does not work in all cases, which prevents you from easily getting the information on if and what tests failed.
+As a workaround you can add the argument `-out <file>` to create a JUnit test report XML file. You can check the file for the results or visualize it, e.g. in [this online tool](https://lotterfriends.github.io/online-junit-parser/).
+
 ### Run all tests
 
 To run all tests the simplest way is to run the `Tests.product` from within Eclipse.
@@ -25,12 +32,6 @@ This is the suggested approach:
     - Specify one or more test methods to run using the `-method <method-name>` arguments. If omitted all test methods in the identified classes will be run.
     - Specifying the bundle where the classes can be found can speed up looking for the classes. Use `-bundle <bundle-symbolic-name>` arguments to specify one ore more bundles to search in. If not specified test classes will be looked for in all bundles ending on `.test`.
 4. Run or debug the test(s) based on your adapted run configuration. Please be aware that this does not work together with the JUnit integration in Eclipse, so you need to check the console output whether a test was run and if it was successful or failed.
-
-You can find more details on the arguments for the test runner [here](https://github.com/halestudio/equinox-test#configuration).
-
-Usually when running the tests like this you should at the end get a summary and details on the failed tests.
-It was observed that this does not work in all cases, which prevents you from easily getting the information on if and what tests failed.
-As a workaround you can add the argument `-out <file>` to create a JUnit test report XML file. You can check the file for the results or visualize it, e.g. in [this online tool](https://lotterfriends.github.io/online-junit-parser/).
 
 Allure
 ------
